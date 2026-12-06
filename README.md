@@ -9,6 +9,7 @@ A collection of agent skills for AI coding agents, covering bug fixing, refactor
 - **i-have-adhd** : Shapes output for readers with ADHD: next action first, numbered steps, visible wins. User-invoked.
 - **keynote-storytelling** : Builds or reviews presentations and slides around one message per slide and a 5-second test.
 - **monte-carlo-forecasting** : Probabilistic delivery forecasts (P50/P85/P95) from historical throughput and cycle time.
+- **pareto-cut** : Finds the 20% of scope that causes 80% of effort and proposes concrete cuts before building. User-invoked.
 - **prototype** : Builds a throwaway prototype to answer a design question.
 - **refactoring** : Plans and executes structural changes that preserve observable behavior.
 - **retro** : Runs a retrospective on a coding session. User-invoked.
