@@ -11,22 +11,24 @@ Move at tornado speed with a strategic investment mindset: deliver correct behav
 
 ## Steps
 
+Run Steps 1–4 in one pass; pause only if Step 3 changes a shared contract or materially expands scope.
+
 ### 1. Locate the seam
 
 Read the target module and its callers. Find information leakage: implementation details callers must know, repeated wiring, misplaced responsibilities, or shared assumptions. If the boundary already fits, keep the change local.
 
-**Done when:** You can name the exact boundary and caller burden to remove, or explain why no boundary change is needed.
+**Proceed to Step 2 once** the exact boundary and caller burden to remove are identified (or it is clear no boundary change is needed).
 
 ### 2. Design it twice
 
-Before editing, compare two designs (silently unless the trade-off needs user judgment):
+Before editing, compare two designs silently:
 
 - The natural local change.
 - A deep-module alternative: a focused interface that hides more behavior and edge cases, eliminates avoidable error states without hiding real failures, and pulls complexity downward.
 
 Choose the design with the lowest overall complexity, accounting for coupling, migration cost, and regression risk. Fewer methods and smaller diffs are not goals in themselves.
 
-**Done when:** You can explain why the chosen design is simpler to understand and change, including its costs.
+**Proceed to Step 3 once** the chosen design is clearly simpler to understand and change, including its costs.
 
 ### 3. Make the change easy, then make the easy change
 
@@ -34,7 +36,7 @@ If the chosen design needs a cleaner seam, refactor it first; then place new beh
 
 If a refactor changes a shared contract or materially expands scope, present the strategic and tactical options with their costs and ask before proceeding. Run relevant tests for affected callers; report anything not verified.
 
-**Done when:** Behavior is verified as far as practical and no avoidable caller-facing complexity was added.
+**Verified when:** Behavior is tested as far as practical and no avoidable caller-facing complexity was added.
 
 ### 4. Boy Scout check
 
