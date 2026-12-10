@@ -11,7 +11,7 @@ Move at tornado speed with a strategic investment mindset: deliver correct behav
 
 ## Steps
 
-Run Steps 1–4 in one pass; pause only if Step 3 changes a shared contract or materially expands scope.
+Run Steps 1–4 in one pass.
 
 ### 1. Locate the seam
 
@@ -34,7 +34,7 @@ Choose the design with the lowest overall complexity, accounting for coupling, m
 
 If the chosen design needs a cleaner seam, refactor it first; then place new behavior in the module that owns it rather than adding caller-side special cases, pass-through wrappers, or temporal coupling. Avoid speculative refactors whose cost or risk outweighs their benefit.
 
-If a refactor changes a shared contract or materially expands scope, present the strategic and tactical options with their costs and ask before proceeding. Run relevant tests for affected callers; report anything not verified.
+When the refactor changes a contract, update all affected callers in the same pass. Run relevant tests for affected callers; report anything not verified.
 
 **Verified when:** Behavior is tested as far as practical and no avoidable caller-facing complexity was added.
 
