@@ -6,6 +6,7 @@ A collection of agent skills for AI coding agents, covering bug fixing, refactor
 
 - **bugfix** : Investigates and fixes a bug, regression, or crash with evidence and regression checks.
 - **grilling** : Stress-tests a plan, decision, or idea by interviewing you until you share an understanding.
+- **handoff** : Compacts the current conversation into a handoff document for another agent.
 - **i-have-adhd** : Shapes output for readers with ADHD: next action first, numbered steps, visible wins. User-invoked.
 - **keynote-storytelling** : Builds or reviews presentations and slides around one message per slide and a 5-second test.
 - **monte-carlo-forecasting** : Probabilistic delivery forecasts (P50/P85/P95) from historical throughput and cycle time.
