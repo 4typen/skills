@@ -5,6 +5,8 @@ A collection of agent skills for AI coding agents, covering bug fixing, refactor
 ## Skills
 
 - **bugfix** : Investigates and fixes a bug, regression, or crash with evidence and regression checks.
+- **code-simplifier** : Simplifies code for clarity and maintainability without changing behavior.
+- **engineering-assurance-review** : Reviews software changes and designs with targeted checks and human checkpoints.
 - **fix-pr-ci** : Diagnoses and fixes a failed PR pipeline, then summarizes the cause, actions, and results. User-invoked.
 - **grilling** : Stress-tests a plan, decision, or idea by interviewing you until you share an understanding.
 - **handoff** : Compacts the current conversation into a handoff document for another agent.
